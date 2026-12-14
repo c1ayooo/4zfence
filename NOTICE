@@ -1,0 +1,13 @@
+4zfence 许可与来源声明
+
+本仓以 GNU Affero General Public License v3.0 发布，全文见 LICENSE。
+
+来源
+----
+本仓的三个包从 4zrcin 旧引擎分叉（c1ayooo/cyber-harness 的 `exts/4zfence`）
+中取出：`scoperules`、`globalfence` 与 `config` 是该扩展与控制面共用的类型
+与判定。取出后不再依赖引擎代码。
+
+第三方依赖
+----------
+本仓只依赖标准库。
